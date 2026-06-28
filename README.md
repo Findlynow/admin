@@ -1,0 +1,2 @@
+# admin
+findly admin dashboard
